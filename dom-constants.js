@@ -84,6 +84,30 @@ var PROJECTS = [
         ],
     },
     {
+        id: 'prompt-beckon',
+        group: 'tool',
+        category: 'Unreal Engine Plugin / Interaction',
+        title: 'Interaction Prompt Beckon',
+        subtitle: 'C++ / Unreal Engine 5 / UMG',
+        tags: [ 'PLUGIN', 'MIT' ],
+        repo: { url: 'https://github.com/Riztazz/InteractionPromptBeckon', label: 'Interaction Prompt Beckon on GitHub' },
+        desc: 'A small interaction system for Unreal Engine 5, open source under MIT. Instant, hold and mash interactions, built mostly from definitions: each one is a DataAsset you set up once and reuse on any actor.',
+        bullets: [
+            'Instant, hold and mash interactions out of the box',
+            'Each interaction is a DataAsset, reused on any actor',
+            'Prompts on screen or in the world, with pooled widgets',
+            'Bring your own scorer, presenter or driver',
+            'Editor checks catch a broken Blueprint setup before Play',
+        ],
+        stack: [
+            { label: 'C++' }, { label: 'Unreal Engine 5' },
+            { label: 'UMG', color: 'blue' }, { label: 'Data Assets', color: 'blue' },
+        ],
+        media: [
+            { type: 'image', src: 'PromptBeckon/promptbeckon-screen.gif', label: 'Prompts', caption: 'Instant, hold and mash prompts, on screen and in the world' },
+        ],
+    },
+    {
         id: 'almation-studio',
         group: 'tool',
         category: 'Developer Tool / Motion Capture',
