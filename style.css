@@ -1159,6 +1159,12 @@ footer a.footer-link:focus-visible {
   align-items:           start;
 }
 
+.project-column {
+  display:        flex;
+  flex-direction: column;
+  gap:            34px;
+}
+
 .column-head {
   display:       flex;
   align-items:   center;
@@ -1486,6 +1492,10 @@ button.project-cover:focus-visible {
 
 .tile__body .project-desc {
   color: #a5b1c9;
+}
+
+.tile__body .project-desc a {
+  color: var(--accent);
 }
 
 .lightbox__viewer video.lb-media-frame {

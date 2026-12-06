@@ -61,7 +61,7 @@ function tileStore(project) {
     }
 
     return '<a class="' + DOM_CLASSES.TILE_REPO + '" href="' + project.store.url + '" target="_blank" rel="noopener noreferrer">'
-        + '<span>STEAM</span></a>';
+        + '<span>' + (project.store.badge || 'STEAM') + '</span></a>';
 }
 
 function tileTags(project) {
@@ -160,9 +160,13 @@ function inGroup(name) {
 }
 
 function renderProjects() {
+    var services = document.getElementById(DOM_IDS.COLUMN_SERVICES);
     var games = document.getElementById(DOM_IDS.COLUMN_GAMES);
     var tools = document.getElementById(DOM_IDS.COLUMN_TOOLS);
 
+    if (services) {
+        services.innerHTML = inGroup('service').map(buildTile).join('');
+    }
     if (games) {
         games.innerHTML = inGroup('game').map(buildTile).join('');
     }

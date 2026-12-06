@@ -1,6 +1,34 @@
 
 var PROJECTS = [
     {
+        id: 'opovi',
+        group: 'service',
+        category: 'Web Service / Co-op World Builder',
+        title: 'Opovi',
+        subtitle: 'TypeScript / MySQL / Realtime Co-op / AI / MCP',
+        store: { url: 'https://opovi.app', badge: 'OPOVI.APP', label: 'Opovi at opovi.app' },
+        desc: 'A co-op world builder for interactive maps, structured lore, and tabletop or RPG settings, live at <a href="https://opovi.app" target="_blank" rel="noopener noreferrer">opovi.app</a>. Built for teams building a world together, or a solo creator working alongside AI agents in the same live workspace.',
+        bullets: [
+            'Interactive tabletop maps with custom pins, regions, tinting, layers, and direct links to lore pages',
+            'Custom world-bible categories with gallery views, table views, and a live schema editor',
+            'Real-time co-op editing and inline margin comments across pages and maps',
+            'Built-in AI co-authoring that reads and cites existing lore pages and posts margin notes',
+        ],
+        stack: [
+            { label: 'TypeScript' },
+            { label: 'MySQL', color: 'blue' },
+            { label: 'Realtime Co-op', color: 'blue' },
+            { label: 'AI / MCP', color: 'green' },
+        ],
+        media: [
+            { type: 'video', src: 'Opovi/opovi-showcase.mp4', poster: 'Opovi/opovi-map.webp', label: 'Opovi feature tour', caption: 'A quick walkthrough of the tabletop map, custom pin styling, world-bible views, category editor, co-op margin comments, and AI co-authoring.' },
+            { type: 'image', src: 'Opovi/opovi-map.webp', label: 'Tabletop map', caption: 'Interactive world map linked straight to your world bible.' },
+            { type: 'image', src: 'Opovi/opovi-world-bible.webp', label: 'World bible page', caption: 'Structured lore pages with inline page links and live map pin references.' },
+            { type: 'image', src: 'Opovi/opovi-comments.webp', label: 'Co-op comments', caption: 'Inline margin comments where teammates and AI review lore side by side.' },
+            { type: 'image', src: 'Opovi/opovi-ai.webp', label: 'AI co-author', caption: 'AI working alongside the map, citing lore pages and posting margin notes.' },
+        ],
+    },
+    {
         id: 'orbital-drift',
         group: 'game',
         category: 'Space Game / Team of 8',
@@ -20,7 +48,7 @@ var PROJECTS = [
             { label: 'Designer Tools', color: 'green' }
         ],
         media: [
-            { type: 'video', src: 'OD/orbital-drift-demo-v5.mp4', poster: 'OD/orbital-drift-demo-v5-poster.webp', label: 'Movement and terminal demo', caption: 'Zero-gravity flight to the ship, the airlock, and a route set at the navigation terminal, then the ship travelling at speed seen through the bridge windows. I built the movement, interactions and UI shown here.' },
+            { type: 'youtube', id: 'RAKz0PoiXfA', label: 'Gameplay trailer', caption: 'Gameplay trailer' },
             { type: 'image', src: 'OD/field-lab.webp', label: 'Field Lab', caption: 'The Field Lab asteroid against the nebula, with the station and the docked ship on top.' },
             { type: 'image', src: 'OD/cave-opening.webp', label: 'Cave opening', caption: 'Looking out at the nebula from the cave under the Field Lab station.' },
             { type: 'image', src: 'OD/ship-exterior.webp', label: 'The ship', caption: "The ship docked in front of the planet's lit edge." }
@@ -276,6 +304,7 @@ var DOM_IDS = {
     LB_PREV: 'lb-prev',
     LB_NEXT: 'lb-next',
     LB_CLOSE: 'lb-close',
+    COLUMN_SERVICES: 'column-services',
     COLUMN_GAMES: 'column-games',
     COLUMN_TOOLS: 'column-tools'
 };
